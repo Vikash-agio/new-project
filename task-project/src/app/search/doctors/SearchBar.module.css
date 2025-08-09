@@ -1,0 +1,148 @@
+.omniPlaceholder {
+  background: #fff;
+  position: relative;
+}
+
+.omniPlaceholderWrapper {
+  padding-top: 20px;
+  padding-bottom: 12px;
+  width: 1180px;
+  margin: auto;
+}
+
+.pureGrid {
+  display: flex;
+  width: 100%;
+}
+
+.pureU1824 {
+  flex: 0 0 75%;
+  max-width: 75%;
+}
+
+.pureU624 {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.spacerSmallTop {
+  margin-top: 4px;
+}
+
+.cushionXlLeft {
+  padding-left: 24px;
+}
+
+.noMarginTop {
+  margin-top: 0 !important;
+}
+
+.omniContainerDesktop {
+  /* Add any specific desktop container styles here */
+}
+
+.omni {
+  width: 100%;
+  color: #414146;
+  font-size: 14px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.clearfix {
+  zoom: 1;
+}
+
+.omniWrapper {
+  float: left;
+  width: 50%;
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+
+/* Search box styles */
+.omniSearchboxWrapper {
+  position: relative;
+}
+
+.omniSearchboxIcon {
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  width: 30px;
+  transform: translateY(-50%);
+}
+
+.omniSearchbox {
+  width: 100%;
+  padding: 10px 10px 10px 50px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.omniSearchboxSmall {
+  /* Additional small searchbox styles if needed */
+}
+
+/* Right column styles */
+.grey3Text {
+  color: #999;
+  font-size: 12px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.purpleText {
+  color: purple;
+}
+
+.hoverUnderline:hover {
+  text-decoration: underline;
+}
+
+.cPointer {
+  cursor: pointer;
+}
+
+/* Icon styles */
+.iconLocation {
+  /* display: inline-block;
+  width: 16px;
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg fill='%23000000' version='1.1' viewBox='144 144 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cg%3E%3Cpath d='m400 190.08c-76.16 0-138.13 61.969-138.13 138.13 0 161.98 127.13 274.91 132.59 279.7 1.5938 1.3398 3.6094 2.0117 5.543 2.0117 1.9297 0 3.9453-0.67188 5.543-2.0977 5.457-4.7031 132.59-117.72 132.59-279.7-0.003906-76.074-61.973-138.04-138.13-138.04zm0 399.94c-24.434-23.68-121.34-126.2-121.34-261.81 0-66.926 54.41-121.34 121.34-121.34 66.922 0 121.34 54.41 121.34 121.34-0.003907 135.44-96.902 238.13-121.34 261.81z'%3E%3C/path%3E%3Cpath d='m400 256.33c-39.633 0-71.793 32.242-71.793 71.793 0 39.633 32.242 71.793 71.793 71.793s71.793-32.242 71.793-71.793c0-39.547-32.16-71.793-71.793-71.793zm0 126.88c-30.312 0-55-24.688-55-55s24.688-55 55-55 55 24.688 55 55c-0.003906 30.316-24.688 55-55 55z'%3E%3C/path%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain; */
+}
+.iconSearch {
+  /* Add your search icon styles here */
+}
+
+.iconDoneBadge {
+  /* Add your done badge icon styles here */
+}
+
+.jumboFont {
+  font-size: 20px;
+}
+
+.posRel {
+  position: relative;
+}
+
+.iconNoMargin {
+  margin: 0;
+}
+
+.iconTopPush {
+  top: 3px;
+}

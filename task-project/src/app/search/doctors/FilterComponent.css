@@ -1,0 +1,1173 @@
+.c-filter__top__wrapper {
+ border-bottom: 1px solid #434ea2;
+    /* width: 106%; */
+    margin: auto;
+    padding: 8px 68px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: #1d2777;
+}
+
+.c-filter__box {
+    background-color: #434ea2;
+    min-width: 160px;
+    position: relative;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 2px;
+    padding: 8px 12px;
+}
+
+.u-pos-rel {
+    position: relative;
+}
+
+.c-dropdown {
+    cursor: pointer;
+}
+
+.c-dropdown__selected {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.c-dropdown__list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    color: #333;
+    width: 100%;
+    border-radius: 2px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    z-index: 10;
+    margin-top: 4px;
+    list-style: none;
+    padding: 0;
+}
+
+.c-dropdown__list__item {
+    padding: 8px 12px;
+}
+
+.c-dropdown__list__item:hover {
+    background-color: #f5f5f5;
+}
+
+.u-d-inlineblock {
+    display: inline-block;
+}
+
+.u-f-right {
+    float: right;
+}
+
+.u-transition--transform {
+    transition: transform 0.3s ease;
+}
+
+.u-color--white {
+    color: white;
+}
+
+.u-c-pointer {
+    cursor: pointer;
+}
+
+.u-spacer--right-thin {
+    margin-right: 4px;
+}
+
+.u-spacer--left {
+    margin-left: auto;
+}
+
+.u-valign--middle {
+    vertical-align: middle;
+}
+
+.c-sort {
+    display: flex;
+    align-items: center;
+}
+
+.c-sort-dropdown {
+    min-width: 200px;
+}
+
+.icon-ic_dropdown {
+    width: 12px;
+    height: 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+
+.c-listing__left {
+  float: left;
+  margin-left: 89px;
+}
+
+/* Header section styles */
+.uv2-spacer--jumbo-xl-hz {
+  margin: 0 0 24px;
+}
+
+.u-color--grey5 {
+  color: #555;
+}
+
+.uv2-cushion--md-top {
+  padding-top: 16px;
+}
+
+.uv2-cushion--8x-bottom {
+  padding-bottom: 32px;
+}
+
+.u-border-general--bottom {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.u-d-flex {
+  display: flex;
+}
+
+.flex-ai-center {
+  align-items: center;
+}
+
+.u-spacer--top-md {
+  margin-top: 16px;
+}
+
+.u-xx-large-font {
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.u-bold {
+  font-weight: 700;
+}
+
+.u-x-large-font-size {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.u-spacer--right-thin {
+  margin-right: 4px;
+}
+
+/* Spotlight card styles */
+.spotlight-card {
+  padding: 16px 0;
+}
+
+.media-carousel {
+  width: 100%;
+}
+
+.c-default-view {
+  position: relative;
+}
+
+.carousel-container {
+  overflow: hidden;
+}
+
+.carousel-item-class {
+  position: relative;
+}
+
+.ad-default {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #f5f5f5;
+  padding: 2px 4px;
+  font-size: 10px;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.carousel-items {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+.c-video-player {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 aspect ratio */
+}
+
+.default-player-class {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.video-thumbnail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.u-bring__front {
+  z-index: 2;
+}
+
+.fade-out {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.u-hide {
+  display: none;
+}
+
+/* Practice section styles */
+.u-cushion--vertical {
+  padding: 16px 0;
+}
+
+.practice-info-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-spotlight-section {
+  flex: 1;
+}
+
+.flex-direction-row {
+  flex-direction: row;
+}
+
+.u-gap-10 {
+  gap: 10px;
+}
+
+.u-circle {
+  border-radius: 50%;
+}
+
+.u-img-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.u-primary-text {
+  color: #14bef0;
+}
+
+.u-grey_3-text {
+  color: #555;
+}
+
+.u-t-underline {
+  text-decoration: underline;
+}
+
+.u-d-inlineblock {
+  display: inline-block;
+}
+
+.u-spacer--top-thin {
+  margin-top: 4px;
+}
+
+/* .u-purple-text {
+  color: #6e45e2;
+} */
+
+.usp-text-section {
+  align-items: center;
+}
+
+.instant-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.card-footer-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.feedback-info {
+  flex: 1;
+}
+
+.uv2-spacer--xl-top {
+  margin-top: 24px;
+}
+
+.o-label--success {
+  background-color: #e6f7ee;
+  color: #00a500;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.uv2-spacer--md-right {
+  margin-right: 16px;
+}
+
+.u-c-pointer {
+  cursor: pointer;
+}
+
+.cta-section {
+  flex: 0 0 auto;
+}
+
+.flex-jc-flex-end {
+  justify-content: flex-end;
+}
+
+.u-justify-center {
+  justify-content: center;
+}
+
+.u-spacer--thin {
+  margin: 4px 0;
+}
+
+.pure-1-1 {
+  width: 100%;
+}
+
+.u-t-capitalize {
+  text-transform: capitalize;
+}
+
+.u-round-corner--large {
+  border-radius: 8px;
+}
+
+.c-btn--dark-medium {
+  background-color: #14bef0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.u-xx-small-font {
+  font-size: 10px;
+  line-height: 12px;
+}
+
+/* Dentist listing card styles */
+.listing-doctor-card {
+  padding: 16px 0;
+}
+
+.u-pos-has {
+  position: relative;
+}
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.LazyLoad {
+  position: relative;
+}
+
+.is-visible {
+  opacity: 1;
+}
+
+.pcd-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.view-profile {
+  margin-top: 8px;
+  background: none;
+  border: 1px solid #14bef0;
+  color: #14bef0;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.info-section {
+  flex: 1;
+  padding: 0 16px;
+}
+
+.doctor-name {
+  font-size: 20px;
+  line-height: 24px;
+  margin: 0;
+  color: #199fd9;
+}
+
+.uv2-spacer--xs-bottom {
+  margin-bottom: 4px;
+}
+
+.uv2-spacer--sm-top {
+  margin-top: 8px;
+}
+
+.u-valign--middle {
+  vertical-align: middle;
+}
+
+.u-dot-separator {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: #555;
+  border-radius: 50%;
+}
+
+.u-spacer--horizontal-less {
+  margin: 0 4px;
+}
+
+.u-light-border {
+  border: 1px solid #e0e0e0;
+}
+
+.u-border--thick {
+  border-width: 2px;
+}
+
+.u-title-font {
+  font-size: 16px;
+}
+
+.u-border-general-dashed-top--gray-10 {
+  border-top: 1px dashed #e0e0e0;
+}
+
+.uv2-spacer--md-top {
+  margin-top: 16px;
+}
+
+.uv2-cushion--lg-top {
+  padding-top: 24px;
+}
+
+.appointment-section {
+  flex: 0 0 auto;
+}
+
+.u-t-center {
+  text-align: center;
+}
+
+.uv2-spacer--md-bottom {
+  margin-bottom: 16px;
+}
+
+.u-color--green {
+  color: #00a500;
+}
+
+.c-btn--light-medium {
+  background-color: white;
+  color: #14bef0;
+  border: 1px solid #14bef0;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Show doctors near me button */
+.c-guided-filter {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #14bef0;
+  font-weight: bold;
+  padding: 16px 0;
+  cursor: pointer;
+}
+
+.icon-ic_filter_system {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+.u-jumbo-font {
+  font-size: 24px;
+}
+
+/* FAQ section styles */
+.c-faq {
+  background-color: white;
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+.u-cushion {
+  padding: 16px;
+}
+
+.c-accordion__group {
+  margin-bottom: 8px;
+}
+
+.c-accordion__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.subtext-font-size {
+  font-size: 14px;
+}
+
+.c-accordion__heading__text {
+  flex: 1;
+}
+
+.u-f-right {
+  float: right;
+}
+
+.c-accordion__body {
+  padding: 0 16px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.is-expanded {
+  max-height: 500px;
+  padding: 16px;
+}
+
+.is-collapsed {
+  max-height: 0;
+}
+
+.c-faq__answer {
+  color: #555;
+  line-height: 1.5;
+}
+
+.u-spacer--vertical {
+  margin: 8px 0;
+}
+
+.u-f-left {
+  float: left;
+}
+
+.u-border-general--top {
+  border-top: 1px solid #e0e0e0;
+}
+
+.c-btn--unstyled {
+  background: none;
+  border: none;
+  color: #14bef0;
+  cursor: pointer;
+}
+
+/* Pagination styles */
+.pure-g {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.pure-u-10-24 {
+  width: 41.6667%;
+}
+
+.pure-u-14-24 {
+  width: 58.3333%;
+}
+
+.u-smallest-font {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.c-breadcrumb__title {
+  color: #555;
+  text-decoration: none;
+}
+
+.u-normal-text {
+  font-weight: normal;
+}
+
+.icon-ic_next_cheveron {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+
+.u-spacer--small-horizontal {
+  margin: 0 8px;
+}
+
+.c-paginator {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.c-paginator li {
+  margin: 0 4px;
+}
+
+.c-paginator li a {
+  display: block;
+  padding: 4px 8px;
+  color: #555;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.c-paginator li.active a {
+  background-color: #14bef0;
+  color: white;
+}
+
+.c-paginator li.disabled a {
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Footer SEO styles */
+.u-cushion--bottom-less {
+  padding-bottom: 8px;
+}
+
+.u-green-text {
+  color: #00a500;
+}
+
+.icon-ic_star_solid {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 2px;
+}
+
+.icon-ic_star_half {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 2px;
+}
+
+/* Animation for FAQ chevron */
+.rotate {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+
+.icon-ic_down_cheveron {
+  transition: transform 0.3s ease;
+}
+/* Base Reset Styles */
+* {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: 100%;
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+
+
+/* Card Component */
+.card {
+  padding: 15px 0;
+  margin-left: 16px;
+  width: 100%;
+  cursor: pointer;
+  max-width: 360px;
+}
+
+/* Flex Container */
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 20px;
+}
+
+/* Button Styles */
+.button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Utility Classes */
+.reset-box-model {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.inherit-font {
+  font: inherit;
+}
+
+.baseline-align {
+  vertical-align: baseline;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .container {
+    margin: 0 20px;
+  }
+  
+  .card {
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+/* FilterComponent.css */
+
+/* Base styles */
+.listing-doctor-card {
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.listing-doctor-card .info-section {
+    padding: 0 16px;
+    flex-grow: 1;
+}
+
+/* Doctor profile image */
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    position: relative;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Doctor info styles */
+/* .doctor-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #00a500;
+    margin-bottom: 8px;
+} */
+
+.u-grey_3-text {
+    color: #737382;
+}
+
+.uv2-spacer--xs-top {
+    margin-top: 4%;
+}
+
+.uv2-spacer--sm-top {
+    margin-top: 8px;
+}
+
+.uv2-spacer--md-top {
+    margin-top: 12px;
+}
+
+.u-border-general-dashed-top--gray-10 {
+    border-top: 1px dashed #e8e8f0;
+    padding-top: 16px;
+}
+
+/* Appointment section */
+.appointment-section {
+    margin: 0 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.u-color--green {
+    color: #00a500;
+}
+
+.u-bold {
+    font-weight: bold;
+}
+
+/* Buttons */
+/* .u-round-corner--large {
+    border-radius: 24px;
+} */
+
+.c-btn--dark-medium {
+    /* background-color: #00a500; */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: 180px;
+    margin-bottom: 8px;
+}
+
+.c-btn--light-medium {
+    background-color: white;
+    /* color: #00a500; */
+    padding: 10px 20px;
+    /* border: 2px solid #00a500; */
+    cursor: pointer;
+    width: 180px;
+}
+
+/* Pagination */
+.c-paginator {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+}
+
+.c-paginator li {
+    margin: 0 5px;
+}
+
+.c-paginator li a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.c-paginator li.active a {
+    background-color: #00a500;
+    color: white;
+    border-color: #00a500;
+}
+
+.c-paginator li.disabled a {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Header styles */
+.u-xx-large-font {
+    font-size: 28px;
+}
+
+.u-x-large-font-size {
+    font-size: 18px;
+}
+
+.u-border-general--bottom {
+    border-bottom: 1px solid #e8e8f0;
+}
+
+/* Flex utilities */
+.u-d-flex {
+    display: flex;
+}
+
+.flex-ai-center {
+    align-items: center;
+}
+
+.flex-jc-flex-end {
+    justify-content: flex-end;
+}
+
+.flex-direction-column {
+    flex-direction: column;
+}
+
+/* Spacing utilities */
+.uv2-spacer--xs-bottom {
+    margin-bottom: 4px;
+}
+
+.uv2-spacer--md-bottom {
+    margin-bottom: 12px;
+}
+
+.u-spacer--thin {
+    margin: 4px;
+}
+
+.uv2-spacer--jumbo-xl-hz {
+    padding: 24px 0;
+}
+
+/* Text utilities */
+.u-t-center {
+    text-align: center;
+}
+
+.u-t-capitalize {
+    text-transform: capitalize;
+}
+
+.u-valign--middle {
+    vertical-align: middle;
+}
+
+/* Dot separator */
+.u-dot-separator {
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    background-color: #737382;
+    border-radius: 50%;
+    margin: 0 8px;
+}
+
+/* Badge styles */
+.pcd-badge {
+    width: 60px;
+    margin-top: 8px;
+}
+
+.view-profile {
+    color: #00a500;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Like icon styles */
+.o-label--success {
+    color: #00a500;
+}
+
+.icon-ic_like_filled::before {
+    content: "👍";
+    margin-right: 4px;
+    color: white;  
+}
+
+.icon-ic_call_filled::before {
+    content: "📞";
+    margin-right: 4px;
+}
+
+.icon-ic_calendar::before {
+    /* content: "📅"; */
+    margin-right: 4px;
+}
+
+/* Base responsive styles */
+@media (max-width: 1200px) {
+  .c-listing__left {
+    margin-left: 40px;
+  }
+  
+  .profile-photo {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .c-btn--dark-medium,
+  .c-btn--light-medium {
+    width: 160px;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .c-filter__top__wrapper {
+    padding: 8px 40px;
+  }
+  
+  .c-filter__box {
+    min-width: 140px;
+  }
+  
+  .listing-doctor-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .info-section {
+    padding: 16px 0;
+  }
+  
+  .appointment-section {
+    width: 100%;
+    margin: 16px 0 0;
+    align-items: flex-start;
+  }
+  
+  .c-btn--dark-medium,
+  .c-btn--light-medium {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .c-listing__left {
+    margin-left: 20px;
+    float: none;
+    width: calc(100% - 40px);
+  }
+  
+  .c-filter__top__wrapper {
+    padding: 8px 20px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .c-filter__box {
+    min-width: calc(50% - 8px);
+  }
+  
+  .u-xx-large-font {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .doctor-name {
+    font-size: 18px;
+  }
+  
+  .card {
+    max-width: 100%;
+    margin-left: 0;
+    padding: 15px;
+  }
+  
+  .flex-container {
+    margin-right: 0;
+  }
+  
+  .c-paginator {
+    flex-wrap: wrap;
+  }
+  
+  .c-paginator li {
+    margin: 4px;
+  }
+}
+
+@media (max-width: 576px) {
+  .c-filter__top__wrapper {
+    padding: 8px 16px;
+  }
+  
+  .c-filter__box {
+    min-width: 100%;
+  }
+  
+  .profile-photo {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .u-x-large-font-size {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  
+  .c-btn--dark-medium,
+  .c-btn--light-medium {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  .c-paginator li a {
+    padding: 4px 8px;
+  }
+  
+  .c-faq {
+    padding: 12px;
+  }
+  
+  .c-accordion__heading {
+    padding: 8px 12px;
+  }
+  
+  .is-expanded {
+    padding: 12px;
+  }
+}
+
+/* Special cases for very small screens */
+@media (max-width: 400px) {
+  .c-listing__left {
+    margin-left: 10px;
+    width: calc(100% - 20px);
+  }
+  
+  .listing-doctor-card {
+    flex-direction: column;
+  }
+  
+  .profile-photo {
+    align-self: center;
+  }
+  
+  .info-section {
+    padding: 12px 0;
+  }
+  
+  .appointment-section {
+    align-items: center;
+  }
+  
+  .u-dot-separator {
+    margin: 0 4px;
+  }
+  
+  .u-spacer--horizontal-less {
+    margin: 0 2px;
+  }
+}
